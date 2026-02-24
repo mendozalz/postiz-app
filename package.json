@@ -130,7 +130,7 @@
     "yup": "^1.4.0"
   },
   "devDependencies": {
-    "@mintlify/scraping": "^3.0.90",
+    "@mintlify/scraping": "^4.0.613",
     "@nestjs/schematics": "^10.0.1",
     "@nestjs/testing": "^10.0.2",
     "@nx/eslint": "18.0.8",
